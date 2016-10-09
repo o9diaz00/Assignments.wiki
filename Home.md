@@ -1,1 +1,1 @@
-Welcome to the Assignments wiki!
+This page contains the instructions for all of the assignments

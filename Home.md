@@ -5,3 +5,5 @@ This page contains the instructions for all of the assignments
 <a href = "https://github.com/o9diaz00/Assignments/wiki/HillCipher-Instructions">HillCipher</a>
 
 <a href = "https://github.com/o9diaz00/Assignments/wiki/TinyMachine-Instructions">Tiny Machine</a>
+
+<a href = "https://github.com/o9diaz00/Assignments/wiki/CIS3003-Project">CIS3003 Project</a>
